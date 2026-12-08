@@ -9,6 +9,8 @@ Documentation
 2.) Go to the terminal of all 3 directories
 and command "npm install" hit enter.
 
+Create 3 split terminals and cd to each of them then run npm install.
+
 3.) Go to the backend directory, and create a file named
 ".env" and configure your environment variables.
 
