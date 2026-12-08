@@ -31,7 +31,6 @@ Note:
 If you are using MongoDB, please make sure you connect first the IP of your MongoDB to the IP of the device you
 are used for development.
 
-Developed by : Fan Karwwanta
-Portfolio Link : https://fankarwanta.com
+Developed by : Fan Karwwanta - Portfolio Link: https://fankarwanta.com
 
 
