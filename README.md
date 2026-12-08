@@ -1,4 +1,4 @@
-﻿# Spamashop_Main
+﻿# Spamashop Main
 
 Documentation
 1. ) Go to the main 3 directories
@@ -30,5 +30,8 @@ Note:
 
 If you are using MongoDB, please make sure you connect first the IP of your MongoDB to the IP of the device you
 are used for development.
+
+Developed by : Fan Karwwanta
+Portfolio Link : https://fankarwanta.com
 
 
